@@ -1,3 +1,5 @@
+![⚙️ Create: Boss Protocol](https://cdn.modrinth.com/data/cached_images/c99ec47034065c191e8f4ef3b950277e65fff0f4_0.webp)
+
 # ⚙️ Create: Boss Protocol
 
 **Build massive factories, slap cannons onto flying airships, and see if your gear actually holds up against endgame bosses.**
